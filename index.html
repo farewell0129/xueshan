@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>瓦屋山旅游</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* 导航栏样式 */
+        header {
+            background-color: royalblue;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 34px;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 70px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #3498db;
+        }
+        
+        /* 横幅样式 */
+        .banner {
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .banner h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .banner p {
+            font-size: 20px;
+            max-width: 600px;
+        }
+        
+        /* 内容区块样式 */
+        .content-section {
+            display: flex;
+            margin-bottom: 60px;
+            border-radius: 8px;
+        }
+        
+        .text-content {
+            flex: 1;
+            padding: 30px;
+        }
+        
+        .image-content {
+            flex: 1;
+            background-size: cover;
+            background-position: center;
+            min-height: 350px;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        
+        .section-text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        /* 底部样式 */
+        footer {
+            background-color: royalblue;
+            color: white;
+            padding: 20px 0;
+        }
+        
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .footer-content a{
+        	color: white;
+        	text-decoration: none;
+        	list-style-type: none;
+        }
+        .contact-info {
+            text-align: left;
+        }
+        
+        .contact-info p {
+            margin: 8px 0;
+        }
+        
+        .copyright {
+            text-align: right;
+        }
+        
+        .copyright p {
+            margin: 8px 0;
+            font-size: 25px;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .content-section {
+                flex-direction: column;
+            }
+            
+            .content-section.reverse {
+                flex-direction: column;
+            }
+            
+            .banner h1 {
+                font-size: 36px;
+            }
+            
+            .banner p {
+                font-size: 18px;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-info, .copyright {
+                text-align: center;
+                margin-bottom: 20px;
+            }
+        }
+        .fan{
+        	border: 1px solid -webkit-text;
+        	color: white;
+        	width: 100px;
+        	height: 35px;
+        	line-height: 35px;
+        	text-align: center;
+        	background-color: royalblue;
+        	float: right;
+        	margin-top: -50px;
+        	margin-right: 150px;
+        	font-size: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">瓦屋山</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a ></li>
+                    <li><a href="jingdian.html">景点介绍</a ></li>
+                    <li><a href="siji.html">四季风光</a ></li>
+                    <li><a href="gonglue.html">旅游攻略</a ></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 横幅 -->
+    <section class="banner">
+    	<img src="img/微信图片_20260423094355_9077_15.jpg" width="1400px" height="500px" style="margin-top: -100px; object-fit: cover;"/>
+    </section>
+
+    <!-- 内容区域 -->
+    <div class="container">
+        <!-- 第一板块：左文字右图片 -->
+        <section class="content-section">
+            <div class="text-content">
+                <p class="section-text" style="margin-top: 0px; color: darkgray; line-height: 25px;"><span style="color: #333333;">核心亮点：</span>地质奇观‌：山顶平坦如桌，面积约11平方公里，四周为千米断崖，形成于2亿多年前的玄武岩喷发，被誉为“中国最高最大的方山”。
+‌春‌：万亩杜鹃花海绽放，被誉为“世界杜鹃花的王国”；
+‌夏‌：72条瀑布飞流直下，兰溪瀑布落差达1040米；
+‌秋‌：红叶漫山，云海翻腾；
+‌冬‌：冰雪期长达半年，冰瀑、雾凇如梦如幻，是南国少有的冰雪胜地。</p >
+            </div>
+            <div class="image-content" style=" background-image: url(img/微信图片_20260423094358_9078_15.jpg); margin-top: -90px; margin-left: 100px;;"></div>
+        </section>
+
+        <!-- 第二板块：左图片右文字 -->
+        <section class="content-section reverse">
+            <div class="image-content" style="margin-top: -90px; background-image: url(img/微信图片_20260423094401_9079_15.jpg);"></div>
+            <div class="text-content" style="margin-left: 100px;">
+                <p class="section-text" style="margin-top: 0px; color: darkgray; line-height: 25px;"><span style="color: #333333;">文化底蕴：</span>瓦屋山是‌中国道教发源地之一‌，相传太上老君曾在此传道，张道陵创五斗米教并留下遗迹。此外，它还与古蜀王蚕丛、女娲补天等传说相关，历史底蕴深厚。</p >
+            </div>
+        </section>
+
+        <!-- 第三板块：左文字右图片 -->
+        <section class="content-section">
+            <div class="text-content">
+                <p class="section-text" style="margin-top: 0px; color: darkgray; line-height: 25px;"><span style="color: #333333;">地理与自然特征：</span>海拔‌：最高点达‌2830米‌，部分资料提及六二九山高达3269米。
+‌面积‌：景区总面积约‌700平方公里‌（65869.8公顷），其中山顶平台面积约11平方公里。
+‌气候‌：属中亚热带湿润季风气候，年均降水量2397.4—2558毫米，年均气温3.9—14.5℃，云雾缭绕，气候垂直差异明显。</p >
+            </div>
+            <div class="image-content" style="margin-top: -100px; margin-left: 160px; background-image: url(img/微信图片_20260423094404_9080_15.jpg);"></div>
+        </section>
+
+        <!-- 第四板块：左图片右文字 -->
+        <section class="content-section reverse">
+            <div class="image-content" style="margin-top: -100px; margin-right: 100px; background-image: url(img/微信图片_20260423094407_9081_15.jpg);"></div>
+            <div class="text-content">
+                <p class="section-text" style="margin-top: 0px; margin-left: 30px; color: darkgray; line-height: 25px;"><span style="color: #333333;">实用贴士：</span>建议‌住山顶民宿‌（如雨台山民宿），推窗即见花海，避开早间入园高峰；
+山顶晨温仅‌8℃‌，需带‌薄羽绒+防滑鞋‌；
+禁止采摘杜鹃花，部分为国家保护品种，环保出行更显尊重。</p >
+            </div>
+        </section>
+    </div>
+    <a href=""><div class="fan">返回</div></a>
+    <!-- 底部 -->
+    <footer style="margin-top: 100px;">
+        <div class="container">
+            <div class="footer-content">
+                <div class="contact-info">
+                    <p style="margin-left: 120px;">瓦屋山风光</p >
+                    <p style="margin-left: 30px; margin-top: 10px;"><a href="index.html">首页</a >&ensp;
+                    <a href="jingdian.html">景点介绍</a >&ensp;
+                    <a href="siji.html">四季风光</a >&ensp;
+                    <a href="gonglue.html">旅游攻略</a ></p >
+                </div>
+                <div class="copyright">
+                    <p>瓦屋山风光</p >
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
